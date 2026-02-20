@@ -1,0 +1,246 @@
+.leave-an-application {
+  padding: 40px 0;
+}
+.leave-an-application__title {
+  font-size: 24px;
+  line-height: 1.333;
+  margin-bottom: 16px;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1.125;
+  letter-spacing: -0.02em;
+  text-align: center;
+
+  margin-bottom: 14px;
+  color: #121417;
+}
+
+.leave-an-application__description {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.714;
+  text-align: center;
+
+  width: 100%;
+  margin: 0 auto;
+  margin-bottom: 20px;
+  color: rgba(18, 20, 23, 0.5);
+}
+
+.leave-an-application__content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+
+.leave-an-application__image {
+  display: none;
+}
+
+.leave-an-application__gap-16 {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.leave-an-application__form {
+  gap: 32px;
+}
+
+.leave-an-application__input {
+  height: 56px;
+  padding: 16px;
+  border: 1px solid rgba(18, 20, 23, 0.1);
+  border-radius: 12px;
+
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.leave-an-application__input::placeholder {
+  color: #121417;
+}
+
+.leave-an-application__input:focus {
+  outline: none;
+  border-color: #4dc274;
+}
+
+.leave-an-application__textarea {
+  height: 104px;
+  resize: none;
+}
+
+.leave-an-application__teachers {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #121417;
+}
+
+.leave-an-application__teachers-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.333;
+  letter-spacing: -0.02em;
+  color: #121417;
+}
+
+.leave-an-application__radio {
+  appearance: none;
+  -webkit-appearance: none;
+  margin: 0;
+  cursor: pointer;
+  position: absolute;
+  left: -9999px;
+}
+
+.leave-an-application__radio-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  position: relative;
+}
+
+.leave-an-application__radio-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  pointer-events: none;
+}
+
+.leave-an-application__radio-icon--checked {
+  display: none;
+}
+
+.leave-an-application__radio:checked
+  + .leave-an-application__radio-icon--unchecked
+  + .leave-an-application__radio-icon--checked {
+  display: block;
+}
+
+.leave-an-application__radio:checked
+  + .leave-an-application__radio-icon--unchecked {
+  display: none;
+}
+
+.leave-an-application__button {
+  color: #fff;
+  background-color: #4dc274;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  height: 52px;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.714;
+}
+
+.leave-an-application__button:hover,
+.leave-an-application__button:focus {
+  background-color: #38ae5f;
+  cursor: pointer;
+}
+
+.leave-an-application__policy {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.333;
+  vertical-align: middle;
+
+  color: rgba(18, 20, 23, 0.5);
+}
+
+.leave-an-application__policy-link {
+  color: rgba(18, 20, 23, 0.5);
+  text-decoration: underline;
+}
+
+@media only screen and (min-width: 768px) {
+  .leave-an-application {
+    padding: 50px 0;
+  }
+  .leave-an-application__title {
+    font-size: 40px;
+    line-height: 1.2;
+
+    margin-bottom: 16px;
+  }
+  .leave-an-application__description {
+    font-size: 18px;
+    line-height: 1.667;
+
+    max-width: 709px;
+    margin-bottom: 64px;
+  }
+  .leave-an-application__teachers-box {
+    flex-direction: row;
+    gap: 16px;
+  }
+  .leave-an-application__button {
+    height: 60px;
+    font-size: 18px;
+    line-height: 1.556;
+  }
+  .leave-an-application__policy {
+    font-size: 14px;
+    line-height: 1.714;
+  }
+}
+
+@media only screen and (min-width: 1280px) {
+  .leave-an-application {
+    padding: 75px 0;
+  }
+
+  .leave-an-application__content {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .leave-an-application__image {
+    height: 578px;
+    border-radius: 30px;
+    overflow: hidden;
+    background-color: #4dc274;
+    display: grid;
+    align-content: space-between;
+  }
+
+  .leave-an-application__image-img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .leave-an-application__image-description {
+    text-align: center;
+    padding: 20px 20px 40px 20px;
+  }
+  .leave-an-application__image-number {
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+  .leave-an-application__image-text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.7);
+  }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1279px) {
+  .leave-an-application__form {
+    padding: 0 102px;
+  }
+}

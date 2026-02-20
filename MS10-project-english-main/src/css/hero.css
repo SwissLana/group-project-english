@@ -1,0 +1,144 @@
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  position: relative;
+  overflow: hidden;
+  margin: 8px auto 0;
+  padding-bottom: 72px;
+  min-height: 709px;
+  max-width: 335px;
+  border-radius: 16px;
+}  
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.hero-title {
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 105%;
+  color: var(--white);
+  margin-bottom: 40px;
+}
+
+.hero-title-accent {
+  color: #bee8cc;
+}
+
+.hero-button {
+  display: block;
+  border-radius: 12px;
+  padding: 14px 24px;
+  max-width: 295px;
+  height: 52px;
+
+  background: var(--green);
+
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 171%;
+  color: var(--white);
+  text-align: center;
+}
+
+.hero-link {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 100%;
+  background-color: var(--white);
+}
+
+@media (min-width: 768px) {
+  .hero-section {
+    justify-content: flex-start;
+    align-items: start;
+    min-height: 857px;
+    max-width: 704px;
+    padding-bottom: 0;
+    border-radius: 30px;
+  }
+
+  .hero-container.container {
+    padding: 260px 32px;
+    width: 100%;
+  }
+
+  .hero-title {
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 117%;
+    color: var(--white);
+    margin-bottom: 32px;
+    max-width: 488px;
+  }
+
+  .hero-button {
+    padding: 16px 64px;
+    max-width: 306px;
+    height: 60px;
+
+    font-size: 18px;
+    line-height: 156%;
+  }
+
+  .hero-link {
+    right: 32px;
+    bottom: 32px;
+    width: 48px;
+    height: 48px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .hero-section {
+    max-width: 1152px;
+    min-height: 629px;
+  }
+
+  .hero-container.container {
+    padding: 164px 64px;
+    margin: 0;
+    width: 100%;
+  }
+
+  .hero-title {
+    margin-bottom: 32px;
+    max-width: 545px;
+  }
+
+  .hero-button {
+    transition: background-color var(--transition-duration-and-func);
+  }
+
+  .hero-button:hover,
+  .hero-button:focus {
+    background-color: #38ae5f;
+  }
+
+  .hero-link {
+    transition: background-color var(--transition-duration-and-func);
+  }
+
+  .hero-link:hover,
+  .hero-link:focus {
+    background-color: var(--light-green);
+  }
+}
